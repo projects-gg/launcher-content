@@ -298,11 +298,11 @@
     "version": "4.2.11"
   },
   "config": {
-    "path": "config/launcher.8204562f474e874ac63b910748090969aeb761bf7802128469a3b7cecbaaf1e5.json",
-    "sha256": "8204562f474e874ac63b910748090969aeb761bf7802128469a3b7cecbaaf1e5",
-    "size": 2643
+    "path": "config/launcher.b7efb18649fdcfe492b5249ec3d4e677485ed3ead05d74acd81fce0fe8a1eb47.json",
+    "sha256": "b7efb18649fdcfe492b5249ec3d4e677485ed3ead05d74acd81fce0fe8a1eb47",
+    "size": 2696
   },
-  "generatedAt": "2026-11-27T04:28:10Z",
+  "generatedAt": "2026-11-30T23:51:43Z",
   "itemArt": {
     "path": "itemart/items.e8ff933120ab41beaa730686784cd400d88af72c683f0061863a5cf38ae217ef.json",
     "sha256": "e8ff933120ab41beaa730686784cd400d88af72c683f0061863a5cf38ae217ef",
@@ -345,5 +345,5 @@
     }
   ],
   "schema": 1,
-  "sequence": 1795753690
+  "sequence": 1796082703
 }
