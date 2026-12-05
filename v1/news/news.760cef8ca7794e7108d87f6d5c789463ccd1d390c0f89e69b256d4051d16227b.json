@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "author": "Projects Ekibi",
+      "body": "### Değişiklikler\n\n- PvP'si açık arazilerde ender incisi, girdap büyüsü ve elitra kullanımı her zaman açık hale getirildi. Bu yan ayarların pasife çekilebilmesi için arazide PvP'nin kapatılması gerekmektedir (PvP'si kapalı olan araziler için herhangi bir ayar değişikliği yapılmayacaktır).\n- Bir chunk'a konulabilen spawner sınırı 1 yerine 2 olarak güncellendi. Spawner'lar iç içe 5 kere konulabildiği için artık bir chunk'a 10 taneye kadar spawner yerleştirilebilir.",
+      "category": "patchNotes",
+      "cover": {
+        "blurhash": "L6IXEF^h00$~?]~94:ni00E3_LNw",
+        "height": 720,
+        "kind": "image",
+        "path": "media/adb857262bad8fa319c0e1a1340174ead24adcb499a19d9282f16ee415eb0e49.webp",
+        "sha256": "adb857262bad8fa319c0e1a1340174ead24adcb499a19d9282f16ee415eb0e49",
+        "size": 83094,
+        "width": 1280
+      },
+      "expiresAt": "2027-01-04T20:59:59Z",
+      "featured": false,
+      "feedOverride": {
+        "fingerprint": "1afa4b9bc866eeccbbbf9202a9e19acbf556b26db7be90214bb10eacf16c61ca",
+        "sourceUrl": "https://discord.com/channels/480094926164590593/480099524652695576/1578729550538350654"
+      },
+      "id": "discord-1578729550538350654",
+      "pinned": false,
+      "publishedAt": "2026-12-05T11:07:36Z",
+      "summary": "Survival Zephyr 5.2.0 #4 yaması 6 Aralık 2026 Pazar 07:15 itibarıyla geçerli olacak.",
+      "tags": [
+        "survival",
+        "zephyr",
+        "güncelleme",
+        "yama"
+      ],
+      "title": "Survival Zephyr 5.2.0 #4 yaması yayınlanıyor"
+    }
+  ],
+  "schema": 1
+}
