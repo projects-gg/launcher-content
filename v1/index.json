@@ -302,7 +302,7 @@
     "sha256": "b7efb18649fdcfe492b5249ec3d4e677485ed3ead05d74acd81fce0fe8a1eb47",
     "size": 2696
   },
-  "generatedAt": "2026-12-14T21:17:08Z",
+  "generatedAt": "2026-12-17T21:56:38Z",
   "itemArt": {
     "path": "itemart/items.d02cf9719a49079e0ab55f1a10a91079dca4c1e5573ec1584aaf205d3749c880.json",
     "sha256": "d02cf9719a49079e0ab55f1a10a91079dca4c1e5573ec1584aaf205d3749c880",
@@ -317,6 +317,26 @@
     "path": "news/news.760cef8ca7794e7108d87f6d5c789463ccd1d390c0f89e69b256d4051d16227b.json",
     "sha256": "760cef8ca7794e7108d87f6d5c789463ccd1d390c0f89e69b256d4051d16227b",
     "size": 1675
+  },
+  "overlay": {
+    "jars": [
+      {
+        "commit": "0f3d2077302a132c9ce509934e117ddfa1911683",
+        "fabricApi": "0.169.5+26.4.1",
+        "file": {
+          "path": "files/49567931ae8c7a757f870d06fc483963aaa22525",
+          "sha1": "49567931ae8c7a757f870d06fc483963aaa22525",
+          "sha256": "78767a2356c8055a0b42d6b2b5bbf3ac04dea52c305673c8b68e49da077f41ac",
+          "size": 2766056
+        },
+        "minecraft": "26.4",
+        "proto": 1,
+        "range": "~26.4",
+        "run": "https://github.com/projects-gg/MinecraftLauncher/actions/runs/50146968241",
+        "testedAt": "2026-12-17T20:17:11Z",
+        "version": "0.1.0+26.4"
+      }
+    ]
   },
   "packs": [
     {
@@ -334,16 +354,16 @@
     {
       "family": "projects",
       "id": "projects-26.3",
-      "latest": "1.0.8",
+      "latest": "1.0.9",
       "manifest": {
-        "path": "packs/projects-26.3/1.0.8.json",
-        "sha256": "8eddc47081203d7a6020ece305d62d2d5a9f064998b0a4bcbbcaaacb85396463",
-        "size": 61438
+        "path": "packs/projects-26.3/1.0.9.json",
+        "sha256": "1067be90e7ada5b2e79dd2fd9383280e63663c11a252b4a5165ee0c13701fc5e",
+        "size": 61402
       },
       "minecraft": "26.3",
       "name": "Projects"
     }
   ],
   "schema": 1,
-  "sequence": 1797283028
+  "sequence": 1797544598
 }
