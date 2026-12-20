@@ -302,7 +302,7 @@
     "sha256": "b7efb18649fdcfe492b5249ec3d4e677485ed3ead05d74acd81fce0fe8a1eb47",
     "size": 2696
   },
-  "generatedAt": "2026-12-17T21:56:38Z",
+  "generatedAt": "2026-12-20T22:43:41Z",
   "itemArt": {
     "path": "itemart/items.d02cf9719a49079e0ab55f1a10a91079dca4c1e5573ec1584aaf205d3749c880.json",
     "sha256": "d02cf9719a49079e0ab55f1a10a91079dca4c1e5573ec1584aaf205d3749c880",
@@ -342,11 +342,11 @@
     {
       "default": true,
       "id": "projects",
-      "latest": "1.0.6",
+      "latest": "1.0.7",
       "manifest": {
-        "path": "packs/projects/1.0.6.json",
-        "sha256": "739666751bc64941c074e890af47f2d89c6b4dc75269318fb2e7c142d1182838",
-        "size": 61671
+        "path": "packs/projects/1.0.7.json",
+        "sha256": "3496c318c795da2fc438b0d8966af006b33985304be9477278a632cb42d4e8af",
+        "size": 60702
       },
       "minecraft": "26.1.2",
       "name": "Projects"
@@ -365,5 +365,5 @@
     }
   ],
   "schema": 1,
-  "sequence": 1797544598
+  "sequence": 1797806621
 }
