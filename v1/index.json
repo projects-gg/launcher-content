@@ -2,57 +2,57 @@
   "afk": {
     "builds": {
       "linux-aarch64": {
-        "path": "afk/4.2.11/linux-aarch64.zip",
-        "sha256": "9b2e4de36b5c15caf361fd8bf9456a5f64050aef44964c070f1b8ce7a0fb94c9",
-        "size": 126719685,
+        "path": "afk/4.4.1/linux-aarch64.zip",
+        "sha256": "3503b42202881f5e4d57da47b2031c53ec5c99b167583fc8cdb7836bda1ebdda",
+        "size": 126885695,
         "urls": [
-          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.2.11/linux-aarch64.zip",
-          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.2.11-linux-aarch64.zip"
+          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.4.1/linux-aarch64.zip",
+          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.4.1-linux-aarch64.zip"
         ]
       },
       "linux-x86_64": {
-        "path": "afk/4.2.11/linux-x86_64.zip",
-        "sha256": "1e8192337e1b14f14ef4a78bde88e08267a1bbfd8297e02adfcbafd246425596",
-        "size": 135336810,
+        "path": "afk/4.4.1/linux-x86_64.zip",
+        "sha256": "25890d48278ea004a39b9129617e6ca933b0e9178e04a1d67b9a38c297282dc7",
+        "size": 135524059,
         "urls": [
-          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.2.11/linux-x86_64.zip",
-          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.2.11-linux-x86_64.zip"
+          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.4.1/linux-x86_64.zip",
+          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.4.1-linux-x86_64.zip"
         ]
       },
       "macos-aarch64": {
-        "path": "afk/4.2.11/macos-aarch64.zip",
-        "sha256": "24f7ea636c89b765c4786b580a8f1997544bc670b29362692afd283b4e5b4062",
-        "size": 72364538,
+        "path": "afk/4.4.1/macos-aarch64.zip",
+        "sha256": "9ff1c9b822be24b321621d4e670cd188e7a0e293b6bf8a49d697eeafc21a04db",
+        "size": 73536108,
         "urls": [
-          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.2.11/macos-aarch64.zip",
-          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.2.11-macos-aarch64.zip"
+          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.4.1/macos-aarch64.zip",
+          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.4.1-macos-aarch64.zip"
         ]
       },
       "macos-x86_64": {
-        "path": "afk/4.2.11/macos-x86_64.zip",
-        "sha256": "14485968aae07a002e85470876c5f67c0d225e3356b10f3405dee539de043dbb",
-        "size": 78173661,
+        "path": "afk/4.4.1/macos-x86_64.zip",
+        "sha256": "67494053955a06c5d173f7b9fad9469eb6ffe16cf605f4df4384d5d18ab2d720",
+        "size": 78240949,
         "urls": [
-          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.2.11/macos-x86_64.zip",
-          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.2.11-macos-x86_64.zip"
+          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.4.1/macos-x86_64.zip",
+          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.4.1-macos-x86_64.zip"
         ]
       },
       "windows-aarch64": {
-        "path": "afk/4.2.11/windows-aarch64.zip",
-        "sha256": "c722682be7966674914b1ab4ab299352d6e36a9509c9c0afebda18dc1d3807f3",
-        "size": 68880375,
+        "path": "afk/4.4.1/windows-aarch64.zip",
+        "sha256": "d2a7cc0887d0c1b628fba0b8a9a70d361012ffe577fd7826b685b60a9fe2bde0",
+        "size": 68909714,
         "urls": [
-          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.2.11/windows-aarch64.zip",
-          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.2.11-windows-aarch64.zip"
+          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.4.1/windows-aarch64.zip",
+          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.4.1-windows-aarch64.zip"
         ]
       },
       "windows-x86_64": {
-        "path": "afk/4.2.11/windows-x86_64.zip",
-        "sha256": "7257162a773774ebfcb0776836a899ef5f7896d1ac91657cf219616af2678bc6",
-        "size": 71713534,
+        "path": "afk/4.4.1/windows-x86_64.zip",
+        "sha256": "63ae9c9ee738120402ec80b05c4ecd9064c0f500836d1edf1f77f0d5bbe6594a",
+        "size": 71736246,
         "urls": [
-          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.2.11/windows-x86_64.zip",
-          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.2.11-windows-x86_64.zip"
+          "https://github.com/projects-gg/Projects-Console-Client/releases/download/4.4.1/windows-x86_64.zip",
+          "https://github.com/projects-gg/launcher-content/releases/download/files/afk-4.4.1-windows-x86_64.zip"
         ]
       }
     },
@@ -295,14 +295,14 @@
       }
     ],
     "recommendedMinecraftVersion": "26.3",
-    "version": "4.2.11"
+    "version": "4.4.1"
   },
   "config": {
     "path": "config/launcher.b7efb18649fdcfe492b5249ec3d4e677485ed3ead05d74acd81fce0fe8a1eb47.json",
     "sha256": "b7efb18649fdcfe492b5249ec3d4e677485ed3ead05d74acd81fce0fe8a1eb47",
     "size": 2696
   },
-  "generatedAt": "2026-12-20T22:43:41Z",
+  "generatedAt": "2026-12-22T08:14:47Z",
   "itemArt": {
     "path": "itemart/items.d02cf9719a49079e0ab55f1a10a91079dca4c1e5573ec1584aaf205d3749c880.json",
     "sha256": "d02cf9719a49079e0ab55f1a10a91079dca4c1e5573ec1584aaf205d3749c880",
@@ -365,5 +365,5 @@
     }
   ],
   "schema": 1,
-  "sequence": 1797806621
+  "sequence": 1797927287
 }
